@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lash Lady Katy | Belmont</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background-color: #f7faf7;
+      color: #2f3e34;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(to bottom right, #cfe8d8, #e9f5ee);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 32px;
+      background-color: #4f7f67;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-size: 16px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      color: #4f7f67;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    footer {
+      background-color: #e9f5ee;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      color: #4f7f67;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Lash Lady Katy</h1>
+  <p>Fresh • Clean • Natural Lash Extensions</p>
+  <a class="button" href="https://instagram.com/yourlashladykaty" target="_blank">
+    Book on Instagram
+  </a>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>
+    Welcome! I’m Katy, a certified lash technician based in <strong>Belmont</strong>.
+    I specialize in natural-looking lash extensions designed to enhance your
+    beauty while keeping a soft, clean, and relaxed vibe. 🌿
+  </p>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="cards">
+    <div class="card">Classic Lash Extensions</div>
+    <div class="card">Hybrid Lash Extensions</div>
+    <div class="card">Volume Lash Extensions</div>
+    <div class="card">Lash Fills</div>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="cards">
+    <div class="card">Classic Full Set – $80</div>
+    <div class="card">Hybrid Full Set – $100</div>
+    <div class="card">Volume Full Set – $120</div>
+    <div class="card">Fills – Starting at $50</div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    📍 Belmont <br/>
+    📲 Instagram: <a href="https://instagram.com/yourlashladykaty" target="_blank">@yourlashladykaty</a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Lash Lady Katy | Belmont
+</footer>
+
+</body>
+</html>
